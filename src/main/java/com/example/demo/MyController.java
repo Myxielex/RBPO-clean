@@ -12,7 +12,7 @@ public class MyController {
     }
 
     @GetMapping("/numbers")
-    public int[] getNumbers() {
-        return new int[]{10, 20, 30};
+    public int getNumbers() {
+        return 10;
     }
 }
